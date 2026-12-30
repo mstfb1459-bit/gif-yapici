@@ -1,0 +1,22 @@
+[package]
+name = "gif-yapici"
+version = "1.0.0"
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "GifYapici"
+path = "src/main.rs"
+
+[dependencies]
+corseus-ortak = { workspace = true, features = ["film"] }
+serde.workspace = true
+gif = "0.14"
+zstd = "0.14"
+rayon = "1"
+tiny-skia = "0.12"
+ab_glyph = "0.2"
+windows-sys = { workspace = true, features = ["Win32_System_DataExchange", "Win32_System_Memory", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_HiDpi"] }
+
+[build-dependencies]
+corseus-yapim.workspace = true
